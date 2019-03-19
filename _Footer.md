@@ -1,0 +1,1 @@
+Dieses Projekt wird von Benjamin Kanzler, Christopher Pschbilla, Dominik Kunzmann, Orlanda Jähde und Vinzent Neuhoff verwaltet.
